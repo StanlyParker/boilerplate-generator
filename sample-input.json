@@ -1,0 +1,26 @@
+{
+    "name": "my-boilerplate-app",
+    "description": "A starter full-stack project (React + Node)",
+    "author": "Your name",
+    "license": "MIT",
+    "frontend": {
+        "framework": "react",
+        "options": {
+            "useTypescript": true,
+            "useTailwind": true,
+            "useEslint": true,
+            "usePrettier": true,
+            "useVitest": true
+        }
+    },
+    "backend": {
+        "framework": "node",
+        "options": {
+            "useTypescript": true,
+            "useEslint": true,
+            "usePrettier": true,
+            "useVitest": true
+        }
+    }
+
+}
